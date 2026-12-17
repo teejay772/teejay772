@@ -2,7 +2,7 @@
 
 <h1 align="center">Nimasha Thejani Ganegoda Gei</h1>
 
-<p align="center"><img src="assets/touchbar-cat.svg" width="100%" alt="A small pixel cat walks by, sits, grooms itself, naps and walks on"></p>
+<p align="center"><a href="https://teejay772.github.io" title="Pet me on my website 🐾"><img src="assets/touchbar-cat.svg" width="100%" alt="A small pixel cat walks by, sits, grooms itself, naps and walks on. Pet it on my website."></a></p>
 
 <p align="center"><img src="assets/icons/round-pushpin.png" width="18" alt=""> Dubai, UAE</p>
 
