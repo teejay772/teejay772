@@ -67,3 +67,5 @@ Systematic long/short research on gold and bitcoin, written up as I go in [quant
 </p>
 
 **Also:** ORCA · CREST · PyRAI2MD
+
+<p align="center"><img src="assets/touchbar-cat.svg" width="100%" alt="A small pixel cat walks by, sits, grooms itself, naps and walks on"></p>
