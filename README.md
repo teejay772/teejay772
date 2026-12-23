@@ -40,7 +40,7 @@ Systematic long/short research on gold and bitcoin, written up as I go in [quant
 
 ### Just for fun
 
-<a href="https://github.com/teejay772/TouchBarCat"><img src="assets/logos/touchbar-cat-logo.svg" height="36" align="absmiddle" alt="Touch Bar Cat logo"></a>&nbsp; [Touch Bar Cat](https://github.com/teejay772/TouchBarCat), a chonky pixel cat for the Mac that lives on the Touch Bar or above the Dock.
+<a href="https://github.com/teejay772/TouchBarCat"><img src="assets/logos/touchbar-cat-logo.svg" height="36" align="absmiddle" alt="Touch Bar Cat logo"></a>&nbsp; [Touch Bar Cat](https://github.com/teejay772/TouchBarCat), a chonky pixel cat for your Mac's Touch Bar or Dock.
 
 ### Toolkit
 
